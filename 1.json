@@ -1,0 +1,90 @@
+{
+    "board": {
+        "width_holes": 10,
+        "height_holes": 19
+    },
+    "components": [
+        {
+            "type": "Custom",
+            "name": "DISPLAY",
+            "width": 8,
+            "height": 1,
+            "x": 1,
+            "y": 4,
+            "rotation": 0,
+            "terminals": 8,
+            "is_flipped_x": false,
+            "is_flipped_y": false
+        },
+        {
+            "type": "RaspberryPiZero2W",
+            "name": "Raspberry Pi Zero 2W",
+            "width": 26,
+            "height": 12,
+            "x": 7,
+            "y": 5,
+            "rotation": 90,
+            "terminals": 40,
+            "is_flipped_x": false,
+            "is_flipped_y": true
+        }
+    ],
+    "connections": [
+        {
+            "source_comp": "DISPLAY",
+            "source_term": "1",
+            "dest_comp": "Raspberry Pi Zero 2W",
+            "dest_term": "2",
+            "custom_path": null
+        },
+        {
+            "source_comp": "DISPLAY",
+            "source_term": "8",
+            "dest_comp": "Raspberry Pi Zero 2W",
+            "dest_term": "2",
+            "custom_path": null
+        },
+        {
+            "source_comp": "DISPLAY",
+            "source_term": "7",
+            "dest_comp": "Raspberry Pi Zero 2W",
+            "dest_term": "6",
+            "custom_path": null
+        },
+        {
+            "source_comp": "DISPLAY",
+            "source_term": "6",
+            "dest_comp": "Raspberry Pi Zero 2W",
+            "dest_term": "24",
+            "custom_path": null
+        },
+        {
+            "source_comp": "DISPLAY",
+            "source_term": "5",
+            "dest_comp": "Raspberry Pi Zero 2W",
+            "dest_term": "22",
+            "custom_path": null
+        },
+        {
+            "source_comp": "DISPLAY",
+            "source_term": "4",
+            "dest_comp": "Raspberry Pi Zero 2W",
+            "dest_term": "18",
+            "custom_path": null
+        },
+        {
+            "source_comp": "DISPLAY",
+            "source_term": "3",
+            "dest_comp": "Raspberry Pi Zero 2W",
+            "dest_term": "19",
+            "custom_path": null
+        },
+        {
+            "source_comp": "DISPLAY",
+            "source_term": "2",
+            "dest_comp": "Raspberry Pi Zero 2W",
+            "dest_term": "23",
+            "custom_path": null
+        }
+    ]
+}
